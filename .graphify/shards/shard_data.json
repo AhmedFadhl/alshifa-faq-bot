@@ -1,0 +1,35 @@
+{
+  "shardId": "shard_data",
+  "nodes": [
+    {
+      "id": "data/faq.json",
+      "name": "faq.json",
+      "label": "faq.json",
+      "type": "module",
+      "kind": "codebase",
+      "file": "data/faq.json",
+      "source_file": "data/faq.json",
+      "containerId": "data",
+      "containerDepth": 1,
+      "language": "unknown",
+      "totalLines": 82,
+      "start_line": 1,
+      "end_line": 82,
+      "fileMtimeMs": 1796322005378.369,
+      "structuralFingerprint": "82L",
+      "complexity": "low",
+      "confidence": "high",
+      "searchKeywords": [
+        "data",
+        "faq",
+        "json",
+        "module"
+      ],
+      "aiSummary": "[unknown] module 'faq.json' (82 lines) [82L].",
+      "in_degree": 0,
+      "out_degree": 0,
+      "is_god_node": false
+    }
+  ],
+  "edges": []
+}

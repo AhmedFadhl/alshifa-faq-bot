@@ -1,0 +1,45 @@
+{
+  "version": "3.0",
+  "totalNodes": 79,
+  "totalEdges": 140,
+  "shardsCount": 8,
+  "godNodes": [
+    "src/AlShifaFaqBot.Cli/Models/FaqModels.cs",
+    "src/AlShifaFaqBot.Cli/Models/FaqModels.cs:TokenUsage",
+    "src/AlShifaFaqBot.Cli/Models/FaqModels.cs:LlmCompletionRequest",
+    "src/AlShifaFaqBot.Cli/Models/FaqModels.cs:LlmCompletionResult",
+    "src/AlShifaFaqBot.Cli/Configuration/BotConfig.cs:BotConfig",
+    "src/AlShifaFaqBot.Cli/Services/LlmClient.cs",
+    "src/AlShifaFaqBot.Cli/Services/LlmClient.cs:HttpLlmClient",
+    "src/AlShifaFaqBot.Cli/Services/EvalRunner.cs",
+    "src/AlShifaFaqBot.Cli/Services/EvalRunner.cs:EvalRunner",
+    "tests/AlShifaFaqBot.Tests/FaqBotServiceTests.cs:FaqBotServiceTests",
+    "tests/AlShifaFaqBot.Tests/LlmClientTests.cs"
+  ],
+  "communities": {},
+  "stats": {
+    "totalNodes": 79,
+    "totalEdges": 140,
+    "godNodesCount": 11,
+    "communitiesCount": 0,
+    "byKind": {
+      "codebase": {
+        "nodes": 79,
+        "edges": 140
+      },
+      "domain": {
+        "nodes": 0,
+        "edges": 0
+      },
+      "knowledge": {
+        "nodes": 0,
+        "edges": 0
+      },
+      "design": {
+        "nodes": 0,
+        "edges": 0
+      }
+    }
+  },
+  "updatedAt": "2026-12-03T18:53:55.205Z"
+}

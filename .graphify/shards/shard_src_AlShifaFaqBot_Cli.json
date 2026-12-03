@@ -1,0 +1,103 @@
+{
+  "shardId": "shard_src_AlShifaFaqBot_Cli",
+  "nodes": [
+    {
+      "id": "src/AlShifaFaqBot.Cli/AlShifaFaqBot.Cli.csproj",
+      "name": "AlShifaFaqBot.Cli.csproj",
+      "label": "AlShifaFaqBot.Cli.csproj",
+      "type": "module",
+      "kind": "codebase",
+      "file": "src/AlShifaFaqBot.Cli/AlShifaFaqBot.Cli.csproj",
+      "source_file": "src/AlShifaFaqBot.Cli/AlShifaFaqBot.Cli.csproj",
+      "containerId": "src/AlShifaFaqBot.Cli",
+      "containerDepth": 2,
+      "language": "unknown",
+      "totalLines": 22,
+      "start_line": 1,
+      "end_line": 22,
+      "fileMtimeMs": 1796322145052.0632,
+      "structuralFingerprint": "18L",
+      "complexity": "low",
+      "confidence": "high",
+      "searchKeywords": [
+        "src",
+        "shifa",
+        "faq",
+        "bot",
+        "cli",
+        "csproj",
+        "module"
+      ],
+      "aiSummary": "[unknown] module 'AlShifaFaqBot.Cli.csproj' (18 lines) [18L].",
+      "in_degree": 0,
+      "out_degree": 0,
+      "is_god_node": false
+    },
+    {
+      "id": "src/AlShifaFaqBot.Cli/Program.cs",
+      "name": "Program.cs",
+      "label": "Program.cs",
+      "type": "module",
+      "kind": "codebase",
+      "file": "src/AlShifaFaqBot.Cli/Program.cs",
+      "source_file": "src/AlShifaFaqBot.Cli/Program.cs",
+      "containerId": "src/AlShifaFaqBot.Cli",
+      "containerDepth": 2,
+      "language": "csharp",
+      "totalLines": 95,
+      "start_line": 1,
+      "end_line": 95,
+      "fileMtimeMs": 1796322137677.9739,
+      "structuralFingerprint": "95L",
+      "complexity": "low",
+      "confidence": "high",
+      "searchKeywords": [
+        "src",
+        "shifa",
+        "faq",
+        "bot",
+        "cli",
+        "program",
+        "module"
+      ],
+      "aiSummary": "[csharp] module 'Program.cs' (95 lines) [95L].",
+      "in_degree": 0,
+      "out_degree": 4,
+      "is_god_node": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "src/AlShifaFaqBot.Cli/Program.cs",
+      "target": "src/AlShifaFaqBot.Cli/Services/LlmClient.cs:HttpLlmClient",
+      "relation": "instantiates",
+      "kind": "codebase",
+      "type": "behavioral",
+      "confidence": "high"
+    },
+    {
+      "source": "src/AlShifaFaqBot.Cli/Program.cs",
+      "target": "src/AlShifaFaqBot.Cli/Services/LlmClient.cs:HttpLlmClient",
+      "relation": "calls",
+      "kind": "codebase",
+      "type": "behavioral",
+      "confidence": "high"
+    },
+    {
+      "source": "src/AlShifaFaqBot.Cli/Program.cs",
+      "target": "src/AlShifaFaqBot.Cli/Services/EvalRunner.cs:EvalRunner",
+      "relation": "instantiates",
+      "kind": "codebase",
+      "type": "behavioral",
+      "confidence": "high"
+    },
+    {
+      "source": "src/AlShifaFaqBot.Cli/Program.cs",
+      "target": "src/AlShifaFaqBot.Cli/Services/EvalRunner.cs:EvalRunner",
+      "relation": "calls",
+      "kind": "codebase",
+      "type": "behavioral",
+      "confidence": "high"
+    }
+  ]
+}

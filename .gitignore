@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.vscode/
+.env
+*.user
+*.suo
+TestResults/
+coverage/
+docs/eval-output.md
